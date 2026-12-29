@@ -34,5 +34,6 @@
 {"date":"2026-12-23","score":83,"parts":{"business":91,"price":84,"mood":63},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.21,"b"]},"sha":"69ff81d0f6"},
 {"date":"2026-12-24","score":83,"parts":{"business":91,"price":84,"mood":63},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.2,"b"]},"sha":"929e7a439f"},
 {"date":"2026-12-25","score":83,"parts":{"business":91,"price":84,"mood":64},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.24,"b"]},"sha":"d972876425"},
-{"date":"2026-12-26","score":83,"parts":{"business":91,"price":84,"mood":64},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.24,"b"]},"sha":"work"}
+{"date":"2026-12-26","score":83,"parts":{"business":91,"price":84,"mood":64},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.24,"b"]},"sha":"14af72b504"},
+{"date":"2026-12-29","score":83,"parts":{"business":91,"price":84,"mood":63},"checks":{"valuation":[0.84,"g"],"growth":[1,"g"],"profit":[1,"g"],"health":[1,"g"],"track":[0.5,"o"],"revisions":[0.66,"g"],"analysts":[1,"g"],"trend":[0.21,"b"]},"sha":"work"}
 ]}
